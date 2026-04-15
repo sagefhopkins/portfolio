@@ -1,0 +1,67 @@
+/*
+ * Editor-specific overrides for Gutenberg preview
+ * Matches the frontend CRT/terminal aesthetic in the block editor
+ */
+
+/* Import Google Fonts in editor */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=IBM+Plex+Mono:wght@300;400;500;700&display=swap');
+
+/* Editor background */
+.editor-styles-wrapper {
+  background: #050a05 !important;
+  color: #00ff41 !important;
+  font-family: 'IBM Plex Mono', monospace !important;
+}
+
+/* Headings in editor */
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+  font-family: 'Orbitron', sans-serif !important;
+  color: #00ff41 !important;
+}
+
+/* Paragraph text in editor */
+.editor-styles-wrapper p {
+  color: rgba(0, 255, 65, 0.8);
+}
+
+/* Links in editor */
+.editor-styles-wrapper a {
+  color: #00ff41;
+}
+
+/* Section label styling */
+.editor-styles-wrapper .section-label {
+  font-family: 'Share Tech Mono', monospace;
+  color: #ffb000;
+}
+
+/* Hero name styling */
+.editor-styles-wrapper .hero-name {
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 0 0 60px rgba(0, 255, 65, 0.15);
+}
+
+/* Metric value styling */
+.editor-styles-wrapper .metric-value {
+  font-family: 'Orbitron', sans-serif;
+  color: #00ff41;
+}
+
+/* Blog card preview */
+.editor-styles-wrapper .blog-card {
+  background: rgba(0, 255, 65, 0.03);
+  border: 1px solid rgba(0, 255, 65, 0.12);
+  padding: 40px;
+}
+
+/* Experiment card preview */
+.editor-styles-wrapper .exp-card {
+  background: rgba(0, 255, 65, 0.03);
+  border: 1px solid rgba(0, 255, 65, 0.12);
+  padding: 40px;
+}

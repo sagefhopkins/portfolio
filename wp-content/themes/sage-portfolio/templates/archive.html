@@ -1,0 +1,48 @@
+<!-- wp:template-part {"slug":"header","area":"header"} /-->
+
+<!-- wp:pattern {"slug":"sage/crt-overlay"} /-->
+<!-- wp:pattern {"slug":"sage/formulas-bg"} /-->
+
+<!-- wp:group {"tagName":"main","className":"sage-section","style":{"spacing":{"padding":{"top":"120px","bottom":"120px","left":"8vw","right":"8vw"}}},"layout":{"type":"default"}} -->
+<main class="wp-block-group sage-section" style="padding-top:120px;padding-right:8vw;padding-bottom:120px;padding-left:8vw">
+
+  <!-- wp:group {"className":"section-header","style":{"spacing":{"margin":{"bottom":"80px"}}},"layout":{"type":"default"}} -->
+  <div class="wp-block-group section-header" style="margin-bottom:80px">
+    <!-- wp:paragraph {"className":"section-label","style":{"typography":{"fontSize":"11px","letterSpacing":"6px","textTransform":"uppercase"}},"textColor":"amber","fontFamily":"share-tech-mono"} -->
+    <p class="section-label has-amber-color has-text-color has-share-tech-mono-font-family" style="font-size:11px;letter-spacing:6px;text-transform:uppercase">Archive</p>
+    <!-- /wp:paragraph -->
+    <!-- wp:query-title {"style":{"typography":{"fontSize":"clamp(2rem, 4vw, 3.5rem)","letterSpacing":"-1px"}},"fontFamily":"orbitron"} /-->
+  </div>
+  <!-- /wp:group -->
+
+  <!-- wp:query {"queryId":2,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"layout":{"type":"default"}} -->
+  <div class="wp-block-query">
+    <!-- wp:post-template {"className":"experiment-cards","layout":{"type":"grid","columnCount":2}} -->
+      <!-- wp:group {"className":"blog-card","style":{"spacing":{"padding":{"top":"40px","bottom":"40px","left":"40px","right":"40px"}}},"layout":{"type":"default"}} -->
+      <div class="wp-block-group blog-card" style="padding-top:40px;padding-right:40px;padding-bottom:40px;padding-left:40px">
+        <!-- wp:post-date {"style":{"typography":{"fontSize":"11px","letterSpacing":"3px","textTransform":"uppercase"}},"textColor":"amber","fontFamily":"share-tech-mono"} /-->
+        <!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"20px","fontWeight":"700","letterSpacing":"1px"},"spacing":{"margin":{"bottom":"16px"}}},"fontFamily":"orbitron"} /-->
+        <!-- wp:post-excerpt {"moreText":"","excerptLength":30,"style":{"typography":{"fontSize":"13px","lineHeight":"1.9"}},"textColor":"text-body"} /-->
+        <!-- wp:post-terms {"term":"category","style":{"typography":{"fontSize":"10px","letterSpacing":"2px","textTransform":"uppercase"}}} /-->
+      </div>
+      <!-- /wp:group -->
+    <!-- /wp:post-template -->
+
+    <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"60px"}}}} -->
+      <!-- wp:query-pagination-previous /-->
+      <!-- wp:query-pagination-numbers /-->
+      <!-- wp:query-pagination-next /-->
+    <!-- /wp:query-pagination -->
+
+    <!-- wp:query-no-results -->
+      <!-- wp:paragraph {"style":{"typography":{"fontSize":"14px"}},"textColor":"text-dim","fontFamily":"share-tech-mono"} -->
+      <p class="has-text-dim-color has-text-color has-share-tech-mono-font-family" style="font-size:14px">> NO RECORDS FOUND IN DATABASE.</p>
+      <!-- /wp:paragraph -->
+    <!-- /wp:query-no-results -->
+  </div>
+  <!-- /wp:query -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer"} /-->
